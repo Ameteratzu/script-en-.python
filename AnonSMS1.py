@@ -1,5 +1,7 @@
 import requests
 
+import utils.transport
+import utils.session
 def enviar_sms(api_key, numero, mensaje):
     """
     Envía un SMS utilizando la API de Textbelt.
